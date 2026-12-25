@@ -2,6 +2,7 @@
 agp = "9.3.3"
 firebaseBom = "33.2.0"
 firebaseBomVersion = "33.16.0"
+googleFirebaseBom = "35.3.0"
 kotlin = "2.2.10"
 coreKtx = "1.13.1"
 junit = "4.13.2"
@@ -21,8 +22,10 @@ androidx-lifecycle-viewmodel-ktx = { module = "androidx.lifecycle:lifecycle-view
 com-google-firebase-firebase-analytics = { module = "com.google.firebase:firebase-analytics" }
 com-google-firebase-firebase-crashlytics = { module = "com.google.firebase:firebase-crashlytics" }
 firebase-analytics = { module = "com.google.firebase:firebase-analytics" }
+firebase-auth = { module = "com.google.firebase:firebase-auth" }
 firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebaseBom" }
 firebase-bom-v33160 = { module = "com.google.firebase:firebase-bom", version.ref = "firebaseBomVersion" }
+firebase-bom-v3530 = { module = "com.google.firebase:firebase-bom", version.ref = "googleFirebaseBom" }
 firebase-crashlytics = { module = "com.google.firebase:firebase-crashlytics" }
 google-firebase-analytics = { module = "com.google.firebase:firebase-analytics" }
 google-firebase-crashlytics = { module = "com.google.firebase:firebase-crashlytics" }
