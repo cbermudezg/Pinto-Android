@@ -192,7 +192,6 @@ fun MultiplayerLandscapeLayout(
         ) {
             // Left Opponent Spot
             Box(
-                modifier = Modifier.width(130.dp),
                 contentAlignment = Alignment.CenterStart
             ) {
                 leftOpponent?.let { player ->
@@ -211,7 +210,6 @@ fun MultiplayerLandscapeLayout(
 
             // Right Opponent Spot
             Box(
-                modifier = Modifier.width(130.dp),
                 contentAlignment = Alignment.CenterEnd
             ) {
                 rightOpponent?.let { player ->
@@ -246,7 +244,7 @@ fun MultiplayerLandscapeLayout(
                     .padding(horizontal = 8.dp),
                 contentAlignment = Alignment.BottomCenter
             ) {
-                CardsInHand(player = localPlayer, viewModel = viewModel)
+                CardsInHand(player = viewModel.getCurrentPlayer(), viewModel = viewModel)
             }
 
             // User Action Buttons (Eat / Draw)
